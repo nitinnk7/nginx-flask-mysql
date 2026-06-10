@@ -1,0 +1,21 @@
+db:
+ image: mariadb:10-focal
+ database: example
+ password: mysecretpassword
+ 
+
+backend:
+ image: nitindocker77/backend
+ tag: latest
+ replicas: 3
+ db_host: db-service
+ db_name: example
+
+
+proxy:
+ image: nitindocker77/proxy
+ tag: latest
+ replicas: 2
+
+
+
