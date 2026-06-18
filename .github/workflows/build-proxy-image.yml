@@ -42,14 +42,14 @@ jobs:
             
         - name: update values.yaml
           run: |
-            yq -i '.proxy.tag = env(IMAGE_TAG)' nginx-flask-mysql-app/values.yaml   
+            yq -i '.proxy.tag = env(IMAGE_TAG)' helm-nginx-flask-mysql-app/values.yaml   
 
         - name: Commit values.yaml
           run: |
            git config --global user.name "github-actions"
            git config --global user.email "github-actions@github.com"
 
-           git add nginx-flask-mysql-app/values.yaml
+           git add helm-nginx-flask-mysql-app/values.yaml
            git commit -m "Update proxy image tag to ${IMAGE_TAG}" || true
            git push origin main 
             
