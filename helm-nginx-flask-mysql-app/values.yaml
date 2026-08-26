@@ -10,5 +10,5 @@ backend:
   db_name: example
 proxy:
   image: nitindocker77/proxy
-  tag: 0558dee
+  tag: 685e1b5
   replicas: 2
