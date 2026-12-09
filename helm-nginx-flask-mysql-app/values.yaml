@@ -5,7 +5,7 @@ db:
 backend:
   image: nitindocker77/backend
   tag: 07079bb
-  replicas: 1
+  replicas: 2
   db_host: db-service
   db_name: example
 proxy:
