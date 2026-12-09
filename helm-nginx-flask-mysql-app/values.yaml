@@ -4,7 +4,7 @@ db:
   password: mysecretpassword
 backend:
   image: nitindocker77/backend
-  tag: c7360b2
+  tag: f5cb364
   replicas: 1
   db_host: db-service
   db_name: example
